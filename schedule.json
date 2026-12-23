@@ -115,6 +115,66 @@
     "image": "images/23-sat-dec5-gfci.jpg"
   },
   {
+    "id": "2026-12-23-1545-slow-drains",
+    "post_at": "2026-12-23T15:45:00-05:00",
+    "image": "images/30-tue-dec22-slow-drains.jpg"
+  },
+  {
+    "id": "2026-12-23-1800-toilet-dye",
+    "post_at": "2026-12-23T18:00:00-05:00",
+    "image": "images/29-sat-dec19-toilet-dye.jpg"
+  },
+  {
+    "id": "2026-12-24-1200-fire-extinguisher",
+    "post_at": "2026-12-24T12:00:00-05:00",
+    "image": "images/31-thu-dec24-fire-extinguisher.jpg"
+  },
+  {
+    "id": "2026-12-24-1700-breaker-panel",
+    "post_at": "2026-12-24T17:00:00-05:00",
+    "image": "images/28-thu-dec17-breaker-panel.jpg"
+  },
+  {
+    "id": "2026-12-25-1200-outlet-gaskets",
+    "post_at": "2026-12-25T12:00:00-05:00",
+    "image": "images/27-tue-dec15-outlet-gaskets.jpg"
+  },
+  {
+    "id": "2026-12-25-1700-garage-seal",
+    "post_at": "2026-12-25T17:00:00-05:00",
+    "image": "images/26-sat-dec12-garage-seal.jpg"
+  },
+  {
+    "id": "2026-12-26-1200-wood-floors",
+    "post_at": "2026-12-26T12:00:00-05:00",
+    "image": "images/32-sat-dec26-wood-floors.jpg"
+  },
+  {
+    "id": "2026-12-26-1700-ice-dams",
+    "post_at": "2026-12-26T17:00:00-05:00",
+    "image": "images/24-tue-dec8-ice-dams.jpg"
+  },
+  {
+    "id": "2026-12-27-1200-vents",
+    "post_at": "2026-12-27T12:00:00-05:00",
+    "image": "images/25-thu-dec10-vents.jpg"
+  },
+  {
+    "id": "2026-12-29-1200-washer-hoses",
+    "post_at": "2026-12-29T12:00:00-05:00",
+    "image": "images/33-tue-dec29-washer-hoses.jpg"
+  },
+  {
+    "id": "2026-12-31-1200-home-binder",
+    "post_at": "2026-12-31T12:00:00-05:00",
+    "image": "images/34-thu-dec31-home-binder.jpg"
+  },
+  {
+    "id": "2027-01-02-1200-roof-check",
+    "post_at": "2027-01-02T12:00:00-05:00",
+    "image": "images/35-sat-jan2-roof-check.jpg"
+  },
+  {
     "id": "2027-01-04-1200-radiators",
     "post_at": "2027-01-04T12:00:00-05:00",
     "image": "images/jan-2027/01-radiators.jpg"

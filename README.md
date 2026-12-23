@@ -43,5 +43,6 @@ on Instagram and in `posted.json`.
 ## Notes
 - Instagram's API allows 50 published posts per 24 hours. 2 stories a day is
   nowhere near that.
-- Anything more than 6 hours late is skipped rather than posted late.
+- Anything more than 20 hours late is skipped rather than posted late (GitHub often
+  runs this job hours behind schedule).
 - Stories posted this way can't have stickers or links. They post the image only.
