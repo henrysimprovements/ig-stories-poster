@@ -160,6 +160,21 @@
     "image": "images/25-thu-dec10-vents.jpg"
   },
   {
+    "id": "2026-12-27-1700-space-heater",
+    "post_at": "2026-12-27T17:00:00-05:00",
+    "image": "images/19-wed-nov25-space-heater.jpg"
+  },
+  {
+    "id": "2026-12-28-1200-water-heater",
+    "post_at": "2026-12-28T12:00:00-05:00",
+    "image": "images/21-tue-dec1-water-heater.jpg"
+  },
+  {
+    "id": "2026-12-28-1700-window-condensation",
+    "post_at": "2026-12-28T17:00:00-05:00",
+    "image": "images/22-thu-dec3-window-condensation.jpg"
+  },
+  {
     "id": "2026-12-29-1200-washer-hoses",
     "post_at": "2026-12-29T12:00:00-05:00",
     "image": "images/33-tue-dec29-washer-hoses.jpg"
