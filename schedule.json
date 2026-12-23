@@ -113,5 +113,65 @@
     "id": "2026-12-05-1200-gfci",
     "post_at": "2026-12-05T12:00:00-05:00",
     "image": "images/23-sat-dec5-gfci.jpg"
+  },
+  {
+    "id": "2027-01-04-1200-radiators",
+    "post_at": "2027-01-04T12:00:00-05:00",
+    "image": "images/jan-2027/01-radiators.jpg"
+  },
+  {
+    "id": "2027-01-06-1200-range-hood",
+    "post_at": "2027-01-06T12:00:00-05:00",
+    "image": "images/jan-2027/02-range-hood.jpg"
+  },
+  {
+    "id": "2027-01-09-1200-water-pressure",
+    "post_at": "2027-01-09T12:00:00-05:00",
+    "image": "images/jan-2027/03-water-pressure.jpg"
+  },
+  {
+    "id": "2027-01-11-1200-basement-moisture",
+    "post_at": "2027-01-11T12:00:00-05:00",
+    "image": "images/jan-2027/04-basement-moisture.jpg"
+  },
+  {
+    "id": "2027-01-13-1200-fridge-coils",
+    "post_at": "2027-01-13T12:00:00-05:00",
+    "image": "images/jan-2027/05-fridge-coils.jpg"
+  },
+  {
+    "id": "2027-01-16-1200-garage-auto-reverse",
+    "post_at": "2027-01-16T12:00:00-05:00",
+    "image": "images/jan-2027/06-garage-auto-reverse.jpg"
+  },
+  {
+    "id": "2027-01-18-1200-electrical-warning",
+    "post_at": "2027-01-18T12:00:00-05:00",
+    "image": "images/jan-2027/07-electrical-warning.jpg"
+  },
+  {
+    "id": "2027-01-20-1200-grout-seal",
+    "post_at": "2027-01-20T12:00:00-05:00",
+    "image": "images/jan-2027/08-grout-seal.jpg"
+  },
+  {
+    "id": "2027-01-23-1200-dishwasher-filter",
+    "post_at": "2027-01-23T12:00:00-05:00",
+    "image": "images/jan-2027/09-dishwasher-filter.jpg"
+  },
+  {
+    "id": "2027-01-25-1200-plan-kitchen",
+    "post_at": "2027-01-25T12:00:00-05:00",
+    "image": "images/jan-2027/10-plan-kitchen.jpg"
+  },
+  {
+    "id": "2027-01-27-1200-foundation-cracks",
+    "post_at": "2027-01-27T12:00:00-05:00",
+    "image": "images/jan-2027/11-foundation-cracks.jpg"
+  },
+  {
+    "id": "2027-01-30-1200-change-orders",
+    "post_at": "2027-01-30T12:00:00-05:00",
+    "image": "images/jan-2027/12-change-orders.jpg"
   }
 ]
